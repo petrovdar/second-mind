@@ -15,6 +15,6 @@
 5. [Три специалиста, сто сигналов и пять выездов](ru/05.md)
 6. [Кто решает, чем может делиться двойник?](ru/06.md)
 
-## [GitHub Discussions](https://github.com/petrovdar/second-mind/discussions)
+## [GitHub Discussions](https://github.com/petrovdar/second-mind/discussions/1)
 
 Какой вопрос вы задаёте первым в своей работе? Для обсуждения используйте обезличенные ситуации. Оставьте при себе документы клиентов, персональные данные и внутренние инструкции.

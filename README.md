@@ -15,6 +15,6 @@ Second Mind is a research project by Ivan Petrov. By *AI twin* we mean a model t
 5. [Three specialists, a hundred alerts and five field visits](en/05.md)
 6. [Who decides what a twin can share?](en/06.md)
 
-## [GitHub Discussions](https://github.com/petrovdar/second-mind/discussions)
+## [GitHub Discussions](https://github.com/petrovdar/second-mind/discussions/1)
 
 What do you ask first in your field? Please anonymize cases. Keep client documents, personal data and internal instructions private.
